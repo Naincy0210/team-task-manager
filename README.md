@@ -1,98 +1,40 @@
-## TaskFlow Manager
+# 🚀 Team Task Manager (Full Stack)
 
-This is a full-stack Team Task Manager application where users can create projects, assign tasks, and track progress. The system supports role-based access where admins can manage tasks and members can update their assigned work.
+A scalable full-stack task management system that allows teams to manage projects, assign tasks, and track progress efficiently with role-based access.
 
-## Features
+---
 
-* User Authentication (Signup / Login)
-* Role-based access (Admin / Member)
-* Create and manage projects
-* Task creation and assignment
-* Task status tracking (pending / completed)
-* Basic dashboard to view tasks
+## 📌 Features
 
-## Tech Stack
+- 🔐 User Authentication (Login / Signup)
+- 👥 Role-Based Access (Admin & Member)
+- 📁 Project Management
+- ✅ Task Assignment & Tracking
+- 📊 Real-Time Task Status Updates
+- 📅 Dashboard Overview
+- ⚠️ Overdue Task Monitoring
 
-Frontend:
+---
 
-* HTML
-* CSS
-* JavaScript (Vite)
+## 🛠️ Tech Stack
 
-Backend:
+### Frontend
+- React (Vite)
+- Tailwind CSS
 
-* Node.js
-* Express.js
-* TypeScript
+### Backend
+- Node.js
+- Express.js
 
-Database:
+### Database
+- MongoDB
 
-* MongoDB
+---
 
-## How to Run Locally
+## ⚙️ Installation & Setup
 
-1. Clone the repository
-2. Install dependencies
+### 1. Clone the repository
 
-```
-npm install
-```
-
-3. Setup environment variables
-
-Create a `.env` file and add:
-
-```
-PORT=5000
-MONGO_URI=your_mongodb_connection
-JWT_SECRET=your_secret_key
-```
-
-4. Start the server
-
-```
-npm run dev
-```
-
-5. Open in browser:
-
-```
-http://localhost:5173
-```
-
-## Project Structure
-
-```
-server/
-  controllers/
-  models/
-  routes/
-  middleware/
-
-src/
-  frontend files
-```
-
-## Live Demo
-
-(Add your Railway link here after deployment)
-
-## Demo Video
-
-(Add your video link here)
-
-## Notes
-
-This project was built as part of a full-stack assignment to demonstrate understanding of:
-
-* REST APIs
-* Authentication
-* Role-based access control
-* Full-stack integration
-
-## Future Improvements
-
-* Better UI/UX
-* Notifications system
-* Real-time updates
-* Task deadlines and reminders
+```bash
+git clone https://github.com/Naincy0210/team-task-manager.git
+cd team-task-manager
